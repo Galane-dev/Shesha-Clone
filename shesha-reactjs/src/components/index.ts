@@ -99,6 +99,7 @@ export { default as CurrencyConverter, type ICurrencyConverterProps } from './cu
 export { SidebarConfigurator } from './configurableSidebarMenu/configurator';
 export { ConfigurableSidebarMenu } from './configurableSidebarMenu';
 export { ComponentSettingsModal } from './configurableSidebarMenu/settingsModal';
+export { default as ForexChart, type IForexChartProps } from './forex-chart';
 export { LabelValueEditor } from './labelValueEditor/labelValueEditor';
 export { default as RichTextEditor, type IRichTextEditorProps } from './richTextEditor';
 export { default as SettingsEditor } from './settingsEditor';

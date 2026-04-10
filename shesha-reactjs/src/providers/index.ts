@@ -8,6 +8,7 @@ export * from './configurableActionsDispatcher';
 export * from './configurableComponent';
 export * from './configurationItemsLoader';
 export * from './dataTable';
+export * from './custom-plugin';
 export * from './dynamicModal';
 export { DynamicModalRenderer } from './dynamicModal/renderer';
 export * from './form';
